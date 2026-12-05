@@ -9,6 +9,9 @@ to try it with.
 
 ## Install
 
+<details open>
+<summary><b>One-line installation (recommended)</b></summary>
+
 Open Terminal (in Applications > Utilities), paste this line and press Return:
 
 ```bash
@@ -22,7 +25,10 @@ Why Terminal: this build is not signed with an Apple developer certificate. macO
 when it was downloaded with a browser; fetched this way, it does not. [install.sh](install.sh) is
 short, if you want to read what it does first.
 
-### By hand instead
+</details>
+
+<details>
+<summary><b>Manual installation</b></summary>
 
 1. Download both zips from [Releases](../../releases/latest) and unzip them.
 2. Move `CordGarden.vst3` into `~/Library/Audio/Plug-Ins/VST3` and the `Synthetic` folder into
@@ -33,6 +39,8 @@ short, if you want to read what it does first.
    ```bash
    xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/CordGarden.vst3
    ```
+
+</details>
 
 ## In Cubase
 
