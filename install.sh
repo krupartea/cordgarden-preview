@@ -26,7 +26,7 @@ trap 'rm -rf "$work"' EXIT
 
 echo "Downloading the plugin (10 MB)..."
 curl -fL --progress-bar "$from/CordGarden-macOS-VST3.zip" -o "$work/plugin.zip"
-echo "Downloading the synthetic kit (335 MB)..."
+echo "Downloading the synthetic kit (311 MB)..."
 curl -fL --progress-bar "$from/CordGarden-Synthetic-Kit.zip" -o "$work/kit.zip"
 
 if ! mkdir -p "$plugins" "$kits"; then
@@ -46,4 +46,5 @@ echo
 echo "Installed:"
 echo "  $plugins/CordGarden.vst3"
 echo "  $kits/Synthetic"
-echo "Start Cubase (or restart it), then Project > Add Track > Instrument: CordGarden is under Drum."
+echo "CordGarden is a VST3 plugin: your music program finds it in that folder as it starts (quit and"
+echo "open it again if it was open). In Cubase: Project > Add Track > Instrument, CordGarden is under Drum."
